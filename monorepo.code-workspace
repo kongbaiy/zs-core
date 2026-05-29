@@ -1,0 +1,19 @@
+{
+    "folders": [
+        // {
+        //     "name": "demo",
+        //     "path": "apps/demo"
+        // },
+        {
+            "name": "remote-assistance",
+            "path": "apps/remote-assistance"
+        }
+    ],
+    "files.exclude": {
+        "**/apps": true,
+        "packages": true,
+        "config": true,
+        "docs": true,
+        "types": true,
+    },
+}
